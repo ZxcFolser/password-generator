@@ -73,5 +73,5 @@ while True:
         result_symbols+=symbols
     for i in range(count):
         password+=random.choice(result_symbols)
-    print(password)
+    print(f'Ваш пароль: {password}')
     break
